@@ -66,3 +66,8 @@ Reflections can also be controlled by a Reflection Mask:
 * A reflection mask controls which textures are reflective.
 
 An example of a reflection mask would be '1, 0, 0, 1'. This corresponds to Low/Mid/High/Steep. This mask tells the shader to use reflections for the low and steep textures, but only use specular highlights for the mid and high textures.
+
+# Normal Maps
+Normal maps (or Bump Maps) are textures that tell the shader which direction the vertex 'normal' is. A vertex normal is a direction perpendicular to the vertex. These normals are often used for lighting. They require a map to add detail to a surface that doesn't contain that detail within the mesh. Normal maps are used in this shader to produce accurate lighting from different directions.
+
+
