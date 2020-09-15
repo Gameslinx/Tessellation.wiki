@@ -35,3 +35,19 @@ This wiki will assume you are the using Direct Draw Surface (DDS) format for you
 **Combined Maps**
 * The tessellation/displacement map should be using DXT5. The alpha channel is used for the steep texture displacement
 * The influence map only needs to use DXT1. The steep texture is not affected by the influence map
+
+Below you can find a detailed look at how each texture functions
+
+# Surface Textures
+This section refers to the albedo / diffuse maps. These are what gives colour to the planet surfaces.
+There are four surface textures for each planet:
+* Low, Mid and High - These are assigned based on a height range provided in your config.
+* Steep - This texture is assigned to slopes, such as mountains. You can adjust the influence of this texture in your config.
+
+**Channels**
+
+The surface textures are simple - The physical colour of the texture is stored in the RGB channels. Specular highlight information is stored in the alpha channel - this determines how light interacts with the texture when viewed from certain directions. If reflections are enabled, the alpha channel is also used to determine which parts of a texture are reflective.
+
+**Specular Highlights**
+
+Specular highlights are the bright spots 
