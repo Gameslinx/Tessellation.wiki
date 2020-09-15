@@ -1,1 +1,0 @@
-Parallax, a shader for Unity games created by Linx.
