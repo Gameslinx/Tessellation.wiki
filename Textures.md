@@ -59,3 +59,10 @@ Specular highlights are spots on a texture that brighten or darken based on the 
 Reflections also use the alpha channel of the surface textures. **Reflections are expensive**, so be careful when making planets with high scene complexity. The shader accepts reflections in the form of a cubemap. A reflection probe is created at the camera location. Relative to the planet, it will follow the camera on the X and Z coordinates, but its Y coordinate is flipped. A cubemap is rendered by this probe every frame unless specified by the user to update less frequently.
 
 The shader will sample this cubemap based on the reflection of the view direction and normal map vector.
+
+The strength of the reflection is determined by the alpha channel of the surface texture. The specular colour and strength is added to this. An alpha of 1 will produce a perfect reflection. An alpha value of 0 will reflect no light at all.
+
+Reflections can also be controlled by a Reflection Mask:
+* A reflection mask controls which textures are reflective.
+
+An example of a reflection mask would be '1, 0, 0, 1'. This corresponds to Low/Mid/High/Steep. This mask tells the shader to use reflections for the low and steep textures, but only use specular highlights for the mid and high textures.
