@@ -53,3 +53,9 @@ The surface textures are simple - The physical colour of the texture is stored i
 Specular highlights are spots on a texture that brighten or darken based on the view direction and light direction. They are an approximation of how light interacts with a surface.
 * The specular strength can be increased by changing the 'smoothness' value in the config. A higher value will reflect more light.
 * The specular colour can be changed by setting 'tintColor' in the config.
+
+**Reflections**
+
+Reflections also use the alpha channel of the surface textures. **Reflections are expensive**, so be careful when making planets with high scene complexity. The shader accepts reflections in the form of a cubemap. A reflection probe is created at the camera location. Relative to the planet, it will follow the camera on the X and Z coordinates, but its Y coordinate is flipped. A cubemap is rendered by this probe every frame unless specified by the user to update less frequently.
+
+The shader will sample this cubemap based on the reflection of the view direction and normal map vector.
