@@ -50,4 +50,6 @@ The surface textures are simple - The physical colour of the texture is stored i
 
 **Specular Highlights**
 
-Specular highlights are the bright spots 
+Specular highlights are spots on a texture that brighten or darken based on the view direction and light direction. They are an approximation of how light interacts with a surface.
+* The specular strength can be increased by changing the 'smoothness' value in the config. A higher value will reflect more light.
+* The specular colour can be changed by setting 'tintColor' in the config.
