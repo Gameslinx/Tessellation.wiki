@@ -3,6 +3,7 @@
 Displacement maps is where Parallax shines. Using tessellation, a much greater amount of vertex detail can be used. Displacement maps move vertices along their normal direction by an amount corresponding to a specific pixel on the map.
 
 Displacement maps can use up to 4 image channels to store heightmaps in. Here is an example of a displacement map I use in Beyond Home:
+
 <img src="https://i.imgur.com/UvAxwt5.jpg" width="25%">
 <img src="https://i.imgur.com/mKGaQpG.png" width="25%">
 
