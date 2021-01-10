@@ -35,6 +35,8 @@ Each planet can take up to 22 textures. Here they are in order:
 ## Format
 This wiki will assume you are the using Direct Draw Surface (DDS) format for your textures. While PNG works, it is **not recommended** because of their memory usage.
 
+**You must be using MipMaps for all of your textures otherwise they will not load**
+
 **Surface Maps**
 * Surface maps should be using DXT5, as the alpha channel is used for specular highlights.
 
