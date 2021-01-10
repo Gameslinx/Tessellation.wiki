@@ -12,3 +12,7 @@ Find your way around the wiki.
 * [Displacement Maps](https://github.com/Gameslinx/Tessellation/wiki/Displacement-Maps)
 
 * [Influence Maps](https://github.com/Gameslinx/Tessellation/wiki/Influence-Maps)
+
+* [Detail Textures](https://github.com/Gameslinx/Tessellation/wiki/Detail-Textures)
+
+* [Reflections](https://github.com/Gameslinx/Tessellation/wiki/Reflections)
