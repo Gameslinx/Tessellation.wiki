@@ -16,3 +16,7 @@ Find your way around the wiki.
 * [Detail Textures](https://github.com/Gameslinx/Tessellation/wiki/Detail-Textures)
 
 * [Reflections](https://github.com/Gameslinx/Tessellation/wiki/Reflections)
+
+### Config
+
+* [Global Config](https://github.com/Gameslinx/Tessellation/wiki/Global-Config)
