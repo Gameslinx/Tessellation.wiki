@@ -21,4 +21,4 @@ Find your way around the wiki.
 
 * [Global Config](https://github.com/Gameslinx/Tessellation/wiki/Global-Config)
 
-* [Quad Subdivision](https://github.com/Gameslinx/Tessellation/wiki/Config---Quad-Subdivision)
+* [Quad Subdivision](https://github.com/Gameslinx/Tessellation/wiki/Quad-Subdivision)
