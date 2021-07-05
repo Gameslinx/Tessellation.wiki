@@ -18,11 +18,3 @@ These settings control the reflections, ONLY when they are enabled for a planet
 ### Lighting Settings
 These settings control each shader pass
 * `tessellateLighting` - Toggles ForwardAdd lighting tessellation. Improves performance of multiple lights. **High performance impact**
-* `tessellateShadows` - Toggles shadow tessellation. **Low performance impact**
-* `tessellate` - Toggles tessellation. **Moderate performance impact**
-* `trueLighting` - Disables ambient light and enforces shadows. Good for cinematics, but night time will become pitch black. **No performance impact**
-
-### Collision Settings
-These settings control the collisions with the tessellated terrain
-* `collide` - Toggles collisions globally. **Low performance impact**
-* `minmusFlatsAreFlat` - Toggles minmus collisions
