@@ -9,24 +9,12 @@ Each planet can take up to 22 textures. Here they are in order:
 * Surface Map (Mid)
 * Surface Map (High)
 * Surface Map (Steep)
-* Detail Map (Low)
-* Detail Map (Mid)
-* Detail Map (High)
-* Detail Map (Low Slope)
-* Detail Map (Mid Slope)
-* Detail Map (High Slope)
 
 **Surface Normal Maps**
 * Surface Normal Map (Low)
 * Surface Normal Map (Mid)
 * Surface Normal Map (High)
 * Surface Normal Map (Steep)
-* Detail Normal Map (Low)
-* Detail Normal Map (Mid)
-* Detail Normal Map (High)
-* Detail Normal Map (Low Slope)
-* Detail Normal Map (Mid Slope)
-* Detail Normal Map (High Slope)
 
 **Combined Maps**
 * Surface Tessellation Map (Low, Mid, High and Steep)
@@ -40,13 +28,10 @@ This wiki will assume you are the using Direct Draw Surface (DDS) format for you
 **Surface Maps**
 * Surface maps should be using DXT5, as the alpha channel is used for specular highlights.
 
-**Detail Maps**
-* Detail maps should also be using DXT5. The alpha channel is used for specular highlights
-
 **Normal Maps - Non Emissive**
 * Normal maps should be using DXT5_NM. The alpha channel is not used.
 
-**Normal Maps - Non Emissive**
+**Normal Maps - Emissive**
 * Normal maps should be using DXT5, with lighting stored in the red-green channel. The alpha channel is used for emission power
 
 **Combined Maps**
