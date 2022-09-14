@@ -2,7 +2,7 @@
 Find your way around the wiki.
 ## General
 * [Home](https://github.com/Gameslinx/Tessellation/wiki)
-## Textures
+## Surface Textures
 * [Textures](https://github.com/Gameslinx/Tessellation/wiki/Textures)
 
 * [Surface Textures](https://github.com/Gameslinx/Tessellation/wiki/Surface-Textures)
@@ -15,8 +15,11 @@ Find your way around the wiki.
 
 * [Reflections](https://github.com/Gameslinx/Tessellation/wiki/Reflections)
 
-### Config
+## Surface Config
 
 * [Global Config](https://github.com/Gameslinx/Tessellation/wiki/Global-Config)
 
 * [Quad Subdivision](https://github.com/Gameslinx/Tessellation/wiki/Quad-Subdivision)
+
+## Scatters
+
