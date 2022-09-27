@@ -23,3 +23,4 @@ Find your way around the wiki.
 
 ## Scatters
 
+* [Scatter System Overview](https://github.com/Gameslinx/Tessellation/wiki/Scatter-System-Overview)
