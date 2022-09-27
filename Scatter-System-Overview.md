@@ -4,6 +4,7 @@ The scatter system is the name given to the technique of placing vast quantities
 ## How it works
 
 **This is a 'quad'. On every planet, the terrain is divided up into these quads. Each are 15x15 vertices which results in 392 triangles in total.**
+
 <img src="https://i.imgur.com/t1bIz8F.png" width="400">
 
 Using a compute shader, each triangle is processed in parallel. A population multiplier determines how many times each triangle is processed. Then, for each triangle, a number of points based on the population multiplier are evaluated. A spawn chance is determined from a number of factors such as altitude, slope, or procedural noise values. If the spawn chance is great enough an object will be placed at this position.
