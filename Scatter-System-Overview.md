@@ -31,6 +31,8 @@ There are four different types of scatters:
 ### Persistent Scatters
 These scatters generate using the rules defined above, will stick to the surface, and will remain in the exact same location. Typically, this is the method used to place rocks or trees.
 
+<img src="https://i.imgur.com/5yM8hPD.png" width="1000">
+
 Pros:
 * Persistent
 * Suitable for collisions
@@ -41,6 +43,8 @@ Cons:
 
 ### Non-Persistent Scatters
 Typically used to place vast amounts of scatters in a small area, such as grass. These are not persistent and will result in defaulting to the initial placement when reloading, restarting the game or regenerating the scatters.
+
+<img src="https://i.imgur.com/3i43mqh.jpg" width="1000">
 
 Pros:
 * Very good detail
@@ -54,6 +58,8 @@ Cons:
 ### Volume Scatters
 Volume scatters can also generate objects upwards. A typical use for this would be kelp. Kelp has long tendrils with a similar structure stacked on top of itself. Volume scatters can stack objects on top of others up to a certain altitude, such as the ocean surface, regardless of the initial altitude of the terrain. This makes kelp forests possible without the kelp growing out of the sea. That would be a bit odd.
 
+<img src="https://i.imgur.com/D5LvpYF.png" width="1000">
+
 Pros:
 * Enables the generation of interesting, contextual objects
 * Allows off-the-surface placement
@@ -64,6 +70,9 @@ Cons:
 * Largest memory impact
 
 ### Fixed-Altitude Scatters
+
+<img src="https://i.imgur.com/lGa6czV.png" width="1000">
+
 Follows exactly the same rules as persistent scatters, but instead places scatters at a specific, defined altitude. A typical use case would be ice bergs that float on top of the ocean. These scatters can be constrained by the same rules as persistent scatters, such as min/max altitude. This means that you can define a terrain altitude range at which these objects will generate at before they are repositioned to the defined altitude. Ice bergs, for example, are more common in shallower water because the temperature is cooler nearer the coast due to the less water there. This makes that distribution possible.
 
 Pros/Cons are the exact same as persistent scatters.
