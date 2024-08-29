@@ -1,4 +1,7 @@
 ![](https://i.imgur.com/TNLmpEr.jpg)
+# Parallax Continued
+This mod is no longer maintained. Are you looking for the Parallax Continued wiki? It's here: https://github.com/Gameslinx/Parallax-Continued/wiki
+
 # **Parallax**
 Parallax is a shader for planets used in Unity games. It enables the use of most PBR materials, resulting in incredibly high quality surface detail.
 Parallax is also able to procedurally generate huge amounts of surface objects such as rocks, trees or grass.
